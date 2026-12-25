@@ -17,10 +17,21 @@ MAC="78:20:2E:2A:38:24"
 SINK="bluez_output.$MAC"
 MAX_RETRIES=3
 
+# Bass boost settings: installed from the repo once, then yours to edit
+BASS_SOURCE="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/jbl-bass-boost.conf"
+BASS_CONFIG="$HOME/.config/pipewire/filter-chain.conf.d/jbl-bass-boost.conf"
+
 ok()   { echo -e "${GREEN}✓${NC} $1"; }
 fail() { echo -e "${RED}✗${NC} $1" >&2; exit 1; }
 
 bass_on() {
+    if [ ! -f "$BASS_CONFIG" ]; then
+        install -Dm644 "$BASS_SOURCE" "$BASS_CONFIG" || fail "Could not install the bass boost settings"
+        systemctl --user enable filter-chain.service 2>/dev/null
+        # A running service only reads new settings after a restart
+        systemctl --user restart filter-chain.service || fail "Could not start the bass boost"
+        ok "Bass boost settings installed"
+    fi
     systemctl --user start filter-chain.service || fail "Could not start the bass boost"
     ok "Bass boost on"
 }

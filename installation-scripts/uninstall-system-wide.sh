@@ -80,6 +80,7 @@ remove_scripts() {
         "git_commit_with_type.sh"
         "docker-cleanup.sh"
         "connect-earbuds.sh"
+        "connect-jbl.sh"
         "setup-node-project.sh"
     )
 
