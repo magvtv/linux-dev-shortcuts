@@ -98,7 +98,7 @@ GIT SHORTCUTS:
 DEVELOPMENT TOOLS:
   docker-cleanup.sh     → Docker cleanup utilities
   setup-node-project.sh → Node.js project setup
-  connect-earbuds.sh    → Bluetooth connection helper
+  connect-jbl.sh        → Connect PH's Skellingtons
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 🎓 INSTALLATION OPTIONS

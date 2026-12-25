@@ -145,7 +145,7 @@ source ~/.bashrc
 
 ### Additional Tools
 - `docker-cleanup.sh` - Docker cleanup utilities
-- `connect-earbuds.sh` - Bluetooth connection helper
+- `connect-jbl.sh` - Connect PH's Skellingtons
 - `setup-node-project.sh` - Node project setup
 - All other `.sh` files in subdirectories
 

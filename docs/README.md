@@ -42,7 +42,7 @@ source ~/.bashrc
 
 ✅ **Additional Tools:**
 - `docker-cleanup.sh` - Docker cleanup utilities
-- `connect-earbuds.sh` - Bluetooth connection helper
+- `connect-jbl.sh` - Connect PH's Skellingtons (`shortcuts skellingtons`)
 - And more...
 
 ### Usage from Anywhere
@@ -157,7 +157,7 @@ dev-shortcuts/
 
 ### Hardware Automation (`hardware-automation/`)
 
-- **`connect-earbuds.sh`** - Comprehensive Bluetooth earbuds connection script for Redmi Buds 6 Play
+- **`connect-jbl.sh`** - Connect or pair PH's Skellingtons (JBL Tune Beam 2) and control bass boost
 
 ## Usage Examples
 
@@ -180,7 +180,7 @@ system-info.sh                              # Show system info
 setup-node-project.sh my-app                # Create Node.js project
 
 # Hardware automation
-sudo connect-earbuds.sh                    # Connect Bluetooth earbuds
+shortcuts skellingtons                     # Connect PH's Skellingtons
 
 # Git helpers
 git_commit_with_type.sh                    # Enhanced git commit
@@ -209,7 +209,7 @@ git timeline                                # Full branch timeline (alias)
 ./project-templates/setup-node-project.sh my-app  # Create Node.js project
 
 # Hardware automation
-sudo ./hardware-automation/connect-earbuds.sh     # Connect Bluetooth earbuds
+./hardware-automation/connect-jbl.sh              # Connect PH's Skellingtons
 ```
 
 ## Adding New Scripts

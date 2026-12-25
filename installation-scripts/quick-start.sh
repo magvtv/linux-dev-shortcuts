@@ -288,7 +288,7 @@ show_available_scripts() {
     echo -e "${CYAN}${BOLD}Development Tools:${NC}"
     echo -e "  ${GREEN}docker-cleanup.sh${NC}      - Docker cleanup utilities"
     echo -e "  ${GREEN}setup-node-project.sh${NC}  - Node.js project setup"
-    echo -e "  ${GREEN}connect-earbuds.sh${NC}     - Bluetooth connection helper"
+    echo -e "  ${GREEN}connect-jbl.sh${NC}         - Connect PH's Skellingtons"
     echo ""
 
     echo -e "${CYAN}${BOLD}Usage Examples:${NC}"

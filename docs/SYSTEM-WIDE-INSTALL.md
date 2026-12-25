@@ -49,7 +49,7 @@ After installation, the following scripts are available system-wide:
 - **`docker-cleanup.sh`** - Clean up Docker containers and images
 
 ### Hardware Automation
-- **`connect-earbuds.sh`** - Bluetooth earbud connection helper
+- **`connect-jbl.sh`** - Connect PH's Skellingtons
 
 ## 📍 Usage from Anywhere
 
