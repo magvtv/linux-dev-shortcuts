@@ -28,7 +28,7 @@ MENU=(
     "gitcheat|$HOME/bin/commit_types_cheatsheet.sh|Commit types cheat sheet"
     "githelp|$HOME/bin/git-alias-help.sh|Git alias cheat sheet"
     "shortcuts sysinfo|$REPO_DIR/system-monitoring/system-info.sh|Show system information"
-    "shortcuts earbuds|$REPO_DIR/hardware-automation/connect-earbuds.sh|Connect Bluetooth earbuds"
+    "shortcuts skellingtons|$REPO_DIR/hardware-automation/connect-jbl.sh|Connect PH's Skellingtons with bass boost"
     "shortcuts node|$REPO_DIR/project-templates/setup-node-project.sh|Set up a new Node.js project"
 )
 
@@ -44,7 +44,7 @@ show_menu() {
     echo -e "${CYAN}=== Dev Shortcuts ===${NC}"
     for entry in "${MENU[@]}"; do
         IFS='|' read -r cmd needs desc <<< "$entry"
-        available "$needs" && printf "  ${GREEN}%-18s${NC} %s\n" "$cmd" "$desc"
+        available "$needs" && printf "  ${GREEN}%-22s${NC} %s\n" "$cmd" "$desc"
     done
     echo -e "Type ${GREEN}shortcuts${NC} to see this again."
 }
